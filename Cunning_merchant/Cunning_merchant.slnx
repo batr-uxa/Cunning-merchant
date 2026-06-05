@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Cunning_merchant/Cunning_merchant.vcxproj" Id="ec762821-e074-4a43-981b-63889d10c00f" />
+</Solution>
